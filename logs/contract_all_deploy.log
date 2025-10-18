@@ -1,0 +1,350 @@
+=== 01 部署CLPositionDescriptorOffchain（开始于：Fri Oct 10 22:06:47 CST 2025） ===
+nohup: ignoring input
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  CLPositionDescriptorOffChain: 0x419b02917D2040a3a6fBE543A7BCc12384FB9938
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.543607319 gwei
+
+Estimated total gas used for script: 1408780
+
+Estimated amount required: 0.00076582311886082 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/01_DeployCLPositionDescriptorOffchain.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/01_DeployCLPositionDescriptorOffchain.s.sol/31337/run-latest.json
+
+=== 02 部署CLPositionManager（开始于：Fri Oct 10 22:06:50 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  Vault: 0x8658aC306eE3f901E64B39f73F7A963FB954032d
+  CLPoolManager: 0xE3F615Ad6ebB2CB9A44160B350B7B4937369F97B
+  Permit2: 0x31c2F6fcFf4F8759b3Bd5Bf0e1084A055615c768
+  unsubscribeGasLimit: 200000
+  CLPositionDescriptor: 0x419b02917D2040a3a6fBE543A7BCc12384FB9938
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  CLPositionManager: 0x92C7851356Df57D33978750fe06786E29E61d7B0
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.475775075 gwei
+
+Estimated total gas used for script: 8153568
+
+Estimated amount required: 0.0038792644267176 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/02_DeployCLPositionManager.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/02_DeployCLPositionManager.s.sol/31337/run-latest.json
+
+=== 03 部署BinPositionManager（开始于：Fri Oct 10 22:06:51 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  Vault: 0x8658aC306eE3f901E64B39f73F7A963FB954032d
+  BinPoolManager: 0x416c1F204277a4dd18d4d562A22f209DcEA45bc9
+  Permit2: 0x31c2F6fcFf4F8759b3Bd5Bf0e1084A055615c768
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  BinPositionManager: 0xA1Ad239929AF1E343707b15265119571921cCd30
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.420347011 gwei
+
+Estimated total gas used for script: 5579286
+
+Estimated amount required: 0.002345236193614146 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/03_DeployBinPositionManager.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/03_DeployBinPositionManager.s.sol/31337/run-latest.json
+
+=== 04 部署CLQuoter（开始于：Fri Oct 10 22:06:51 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  CLPoolManager: 0xE3F615Ad6ebB2CB9A44160B350B7B4937369F97B
+  CLQuoter: 0xB174AB6c7e2A2d1fe80e9A1038bea32690A7c8B8
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.387332573 gwei
+
+Estimated total gas used for script: 2622954
+
+Estimated amount required: 0.001015955521680642 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/04_DeployCLQuoter.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/04_DeployCLQuoter.s.sol/31337/run-latest.json
+
+=== 05 部署BinQuoter（开始于：Fri Oct 10 22:06:51 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  BinPoolManager: 0x416c1F204277a4dd18d4d562A22f209DcEA45bc9
+  BinQuoter: 0x04a33Ac79f2EEf273571F2CB38807139a7132cBf
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.351953949 gwei
+
+Estimated total gas used for script: 2430166
+
+Estimated amount required: 0.000855306520425534 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/05_DeployBinQuoter.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/05_DeployBinQuoter.s.sol/31337/run-latest.json
+
+=== 06 部署CLMigrator（开始于：Fri Oct 10 22:06:52 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  CLPositionManager: 0x92C7851356Df57D33978750fe06786E29E61d7B0
+  Permit2: 0x31c2F6fcFf4F8759b3Bd5Bf0e1084A055615c768
+  CLMigrator: 0x2EBb72124d316b71A40519761EbCC362899CF051
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.313219873 gwei
+
+Estimated total gas used for script: 5694040
+
+Estimated amount required: 0.00178348648565692 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/06_DeployCLMigrator.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/06_DeployCLMigrator.s.sol/31337/run-latest.json
+
+=== 07 部署BinMigrator（开始于：Fri Oct 10 22:06:52 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  BinPositionManager: 0xA1Ad239929AF1E343707b15265119571921cCd30
+  Permit2: 0x31c2F6fcFf4F8759b3Bd5Bf0e1084A055615c768
+  BinMigrator: 0x95Bea63441c36718D0F48016D5D01Cb5e8Bd89Ef
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.278659707 gwei
+
+Estimated total gas used for script: 5250167
+
+Estimated amount required: 0.001463009997921069 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/07_DeployBinMigrator.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/07_DeployBinMigrator.s.sol/31337/run-latest.json
+
+=== 08 部署MixedQuoter（开始于：Fri Oct 10 22:06:52 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  factoryV3: 0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865
+  factoryV2: 0x6725F303b657a9451d8BA641348b6761A6CC7a17
+  factoryStable: 0xe6A00f8b819244e8Ab9Ea930e46449C2F20B6609
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  clQuoter: 0xB174AB6c7e2A2d1fe80e9A1038bea32690A7c8B8
+  binQuoter: 0x04a33Ac79f2EEf273571F2CB38807139a7132cBf
+  mixedQuoter: 0x3864f38374dCbeF41deaeBd6e5BB01040F82eF91
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.252868269 gwei
+
+Estimated total gas used for script: 5676340
+
+Estimated amount required: 0.00143536627005546 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/08_DeployMixedQuoter.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/08_DeployMixedQuoter.s.sol/31337/run-latest.json
+
+=== 09 部署CLTickLens（开始于：Fri Oct 10 22:06:53 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  CLPoolManager: 0xE3F615Ad6ebB2CB9A44160B350B7B4937369F97B
+  TickLens: 0xf3605FFc0Bf213D593eF1368649cBfF2d4C0636f
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.228824413 gwei
+
+Estimated total gas used for script: 1089606
+
+Estimated amount required: 0.000249328453351278 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/09_DeployCLTickLens.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/09_DeployCLTickLens.s.sol/31337/run-latest.json
+
+=== 10 部署BinPositionManagerHelper（开始于：Fri Oct 10 22:06:53 CST 2025） ===
+No files changed, compilation skipped
+Script ran successfully.
+
+== Logs ==
+  [BaseScript] SCRIPT_CONFIG: local-periphery
+  [BaseScript] Reading config from: /root/foundry/infinity-periphery/script/config/local-periphery.json
+  binPoolManager: 0x416c1F204277a4dd18d4d562A22f209DcEA45bc9
+  binPositionManager: 0xA1Ad239929AF1E343707b15265119571921cCd30
+  Permit2: 0x31c2F6fcFf4F8759b3Bd5Bf0e1084A055615c768
+  WETH: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+  BinPositionManagerHelper: 0x395b3E0EDbaf67b7ADf779e211ca7b35b52122e9
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.207622419 gwei
+
+Estimated total gas used for script: 3153854
+
+Estimated amount required: 0.000654810796652826 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /root/foundry/infinity-periphery/broadcast/10_DeployBinPositionManagerHelper.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /root/foundry/infinity-periphery/cache/10_DeployBinPositionManagerHelper.s.sol/31337/run-latest.json
+

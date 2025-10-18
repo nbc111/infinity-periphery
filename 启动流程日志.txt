@@ -1,0 +1,14 @@
+
+
+
+1、启动
+在当前目录下直接执行deploy.sh文件，请查看’infinity-periphery启动流程.jpg‘
+
+2、日志
+
+日志在logs文件夹里面
+
+3、详情日志
+在目录/root/foundry/infinity-periphery/broadcast
+
+4、具体执行部署详情，请查看deploy.sh文件
